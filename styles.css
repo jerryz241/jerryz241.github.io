@@ -404,6 +404,38 @@ a { color: var(--brand-700); }
 }
 .team-card p:last-child { margin-bottom: 0; }
 
+.advisors {
+  margin-top: 48px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(17, 61, 56, 0.12);
+}
+.advisors h3 { font-size: 1.3rem; margin-bottom: 0.3em; }
+.advisors .section-sub { margin-bottom: 28px; }
+.advisor-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 28px;
+}
+.advisor-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(17, 61, 56, 0.08);
+}
+.advisor-name {
+  font-weight: 600;
+  color: var(--ink-900);
+  font-size: 0.95rem;
+}
+.advisor-org {
+  font-size: 0.85rem;
+  color: var(--ink-500);
+}
+
 /* CTA */
 .cta-section {
   background: linear-gradient(160deg, var(--brand-900), var(--brand-700));
@@ -437,6 +469,7 @@ a { color: var(--brand-700); }
   .grid-2, .steps, .team-grid { grid-template-columns: 1fr; }
   .product-grid { grid-template-columns: 1fr; }
   .product-visual { max-width: 320px; margin: 0 auto; }
+  .advisor-list { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 720px) {
@@ -445,4 +478,5 @@ a { color: var(--brand-700); }
   .hero-stats { grid-template-columns: 1fr; gap: 20px; }
   .section { padding: 64px 0; }
   .hero { padding: 56px 0 48px; }
+  .advisor-list { grid-template-columns: 1fr; }
 }
