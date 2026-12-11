@@ -405,7 +405,7 @@ a { color: var(--brand-700); }
 .team-card p:last-child { margin-bottom: 0; }
 
 .advisors {
-  margin-top: 48px;
+  margin-top: 72px;
   padding-top: 40px;
   border-top: 1px solid rgba(17, 61, 56, 0.12);
 }
